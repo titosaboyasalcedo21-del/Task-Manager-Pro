@@ -1,0 +1,2 @@
+#!/bin/bash
+php -d extension=pdo.so -d extension=pdo_sqlite.so -d extension=xml.so -d extension=dom.so /home/zero/Documentos/task-manager-pro/artisan "$@"
